@@ -6,10 +6,13 @@
 
 <p align="center"><strong>Free to use. Built by SENSEI. Improved together.</strong></p>
 
-Riff MCP connects your AI assistant to [REAPER](https://www.reaper.fm/). Highlight a few vocal clips and say **“Bring these down 3 dB.”** Your assistant can use Riff to make that edit in your session. You can type the same request.
+Riff MCP connects an AI app on your computer to <a href="https://www.reaper.fm/"><img src="assets/reaper-badge.svg" alt="REAPER" width="94" height="22" align="absmiddle"></a>, the software you use to record and mix music.
+
+Select a few vocal clips in REAPER. In your AI app, type **“Bring these down 3 dB.”** If the app supports voice input, you can say it out loud. The app figures out what you mean and uses Riff MCP to turn down just those clips.
 
 <p align="center">
   <a href="#get-started">Get started</a> ·
+  <a href="#use-your-language">Use your language</a> ·
   <a href="#the-curtis-mayfield-test">The Curtis Mayfield Test</a> ·
   <a href="#share-a-workflow">Share a workflow</a> ·
   <a href="#developers-and-agents">Developers and agents</a>
@@ -41,57 +44,76 @@ Those are the contributions I'm most interested in.
 
 ## Get started
 
-<img src="assets/start.svg" width="24" align="left" alt=""> **For musicians · Start with your assistant**
+<img src="assets/start.svg" width="24" align="left" alt=""> **For musicians**
 
-You'll need REAPER and an assistant that can connect to tools on the same computer. Our first setup is for Mac. Riff MCP is part of **Riff-MIDI**, the universal audio controller we're building at SEIHouse. You won't need a Riff-MIDI subscription. Your assistant may have its own costs.
+Our first setup is for Mac. You’ll need REAPER and an AI app that can use tools on your Mac. Riff MCP is part of **Riff-MIDI**, the universal audio controller we’re building at SEIHouse. You won’t need a Riff-MIDI subscription. Your AI app may have its own costs.
 
-### Copy this into your AI assistant
+### Where to paste the setup request
 
-Use the copy button on the box below. If the installer isn't available yet, your assistant will tell you where to check back.
+1. On the Mac you use for recording, open an AI app such as **Codex** and start a new chat.
+2. Copy the text in the box below and paste it where you normally type a message to the AI. Send it there. You don’t need to type anything into REAPER or Terminal.
+3. The AI will check whether there’s a release for your Mac. If it only gives you instructions, you can ask it to walk you through one step at a time. To control REAPER after setup, the app needs to be able to run Riff MCP on your Mac.
 
 ```text
-Help me set up Riff MCP for REAPER.
-Check the official project and its public releases first.
-https://github.com/SEIHouse/RIFF-MCP
+Help me set up Riff MCP for REAPER on this Mac.
+Use my preferred language. If you’re unsure, ask which one.
 
-If there's no official install for my computer yet, stop and
-give me the releases link. Don't install a substitute.
+Check https://github.com/SEIHouse/RIFF-MCP/releases first.
+If you can’t check, say so. If there’s no official release
+for my Mac, give me the link and stop. Don’t install a substitute.
 
-If it's available, follow the official setup instructions.
-If you can't access my computer, guide me one step at a time.
-Ask before changing settings or restarting REAPER.
+Follow the official setup instructions. Tell me what you need
+to install or change and ask before you do it. Ask before
+restarting REAPER. If I need to do a step myself, give me
+one step at a time and wait for me to finish it.
 
-Once connected, use Riff to tell me which project is open.
-Leave my session unchanged until I ask for an edit.
+Ask me to open a saved project. Use Riff MCP to read its name
+and tempo from REAPER. Tell me both without changing anything.
+If you can’t read them, explain what’s missing. Don’t guess.
 ```
+
+**How you’ll know it worked** — The AI tells you the name of the project you opened and its tempo in beats per minute. If it can only explain where to find those details, you haven’t confirmed the connection yet.
+
+### Use your language
+
+You can ask in a language your AI app understands, even if REAPER’s menus are in English. For example, these are three ways to ask the same question.
+
+- **English** — “Which tracks are muted?”
+- **Español** — “¿Qué pistas están silenciadas?”
+- **العربية** — <span dir="rtl" lang="ar">ما المسارات المكتومة؟</span>
+
+Your AI app interprets the question, asks Riff MCP to read the track settings, and can answer in your language. REAPER’s menus stay as they are. For spoken requests, your app or device also needs to recognize speech in that language. You can always type the request instead.
 
 ### Things to try once connected
 
-<img src="assets/studio.svg" width="24" align="left" alt=""> **Open a saved project you recognize.** Start with a question you can check.
+<img src="assets/studio.svg" width="24" align="left" alt=""> **Start by listening or reading.** These questions leave your project unchanged.
 
-- “Which tracks are hidden from my mixer?”
-- “Show me the tracks that are hidden from the timeline.”
-- “Mute the clips I've highlighted.”
+- “Which tracks are hidden from my mixer? Tell me their names.”
+- “How many clips do I have selected?”
 
-For the last one, try it on a copy of a project. Press **Command + Z** once to undo the mute.
+To try an edit, open a **copy** of a project, select a few clips and ask “Mute just the selected clips.” Play that section to hear the change. In REAPER, choose **Edit → Undo** or press **Command + Z** to reverse it.
 
 ## Share a workflow
 
-<img src="assets/community.svg" width="24" align="left" alt=""> **You can contribute without writing code.** Tell us what you want to do, where you get stuck and what you wish you could say or press instead.
+<img src="assets/community.svg" width="24" align="left" alt=""> **You can contribute without writing code.** Tell us about one moment in a recording session when you wanted to do something and got stuck. You can write in your own language.
 
-A recipe is a set of steps you can reuse. If you've worked out a way to record with a screen reader, a single switch or short voice commands, we'd love to hear what works. If you've never been able to get started, we'd like to hear where you got stuck, too.
+> “I record one line at a time. After each take, I want to hear the last line and the beat leading into it. I’d like to say ‘play that back’ without reaching for the mouse.”
 
-[Describe a barrier or share a recipe](https://github.com/SEIHouse/RIFF-MCP/issues/new) · [Browse community ideas](https://github.com/SEIHouse/RIFF-MCP/issues)
+That’s enough to start. If you already have a sequence of steps that works, we call that a **recipe**. We’d especially like to hear how you work with a screen reader, a single switch or short voice commands.
 
-Issues are public. A description of the task is enough. Please keep private recordings, medical details, personal file paths and credentials out of your post.
+[Share a request or recipe on GitHub](https://github.com/SEIHouse/RIFF-MCP/issues/new) · [Read other people’s ideas](https://github.com/SEIHouse/RIFF-MCP/issues)
+
+Sign in to GitHub, give your request a short title, write what you’d like to do, and submit it. **Your post will be public.** Leave out private recordings, medical details, passwords and personal file paths.
 
 ## Developers and agents
 
-<img src="assets/code.svg" width="24" align="left" alt=""> **MCP** stands for Model Context Protocol. It lets a compatible assistant discover and call tools. Riff's first integration uses a local Bridge to communicate with REAPER.
+<img src="assets/code.svg" width="24" align="left" alt=""> **MCP** stands for Model Context Protocol. It lets an AI app find out which tools are available and ask them to perform a task. Riff MCP uses a small program called the Bridge to send requests to REAPER on the same computer and read back the results.
 
-**Public package status** · This repository currently contains the introduction and artwork. Check [official releases](https://github.com/SEIHouse/RIFF-MCP/releases) for supported systems and installation instructions. Only report a successful connection after the running DAW responds.
+**Language handling** · Interpret requests in the user’s language. Use the tool names and arguments Riff MCP provides. When searching for a control, try its English REAPER name if a translated search finds nothing. Preserve project and track names exactly, and explain the result in the user’s language.
 
-**Contributing** · SEIHouse maintains Riff MCP. Start with an issue describing the musical task. If you have a working method, include the relevant REAPER version, operating system, steps and how someone can tell it worked. For an edit, explain how to reverse it.
+**Public package status** · This repository currently contains the introduction and artwork. Check [official releases](https://github.com/SEIHouse/RIFF-MCP/releases) for supported systems and installation instructions. Confirm the connection by reading the open project’s name and tempo from REAPER.
+
+**Contributing** · SEIHouse maintains Riff MCP. Start with an issue describing the musical task. If you have a working method, include your REAPER version, operating system, steps and how someone can tell it worked. For an edit, explain how to reverse it.
 
 ---
 
